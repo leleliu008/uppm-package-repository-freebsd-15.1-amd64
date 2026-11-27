@@ -1,0 +1,5 @@
+summary: A lightweight and portable command-line YAML processor
+webpage: https://mikefarah.gitbook.io/yq
+version: 4.53.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.11.27/yq-4.53.3-freebsd-15.1-amd64.release.tar.xz
+bin-sha: 19a3f88e20703649e4d0ed7d15d30da9c9021efb5639d015071a7cbd16be6236

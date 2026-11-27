@@ -1,0 +1,5 @@
+summary: Bourne-Again SHell, a UNIX command interpreter
+webpage: https://www.gnu.org/software/bash
+version: 5.3.9
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.11.27/bash-5.3.9-freebsd-15.1-amd64.release.tar.xz
+bin-sha: a29099e7043d115531ec27a840415ef227f2bb41977b3578dfc13b710d7ba73c
