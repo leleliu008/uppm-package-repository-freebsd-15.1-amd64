@@ -1,5 +1,5 @@
 summary: A popular data compression program developed by GNU
 webpage: https://www.gnu.org/software/gzip
 version: 1.15
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.11.27/gzip-1.15-freebsd-15.1-amd64.release.tar.xz
-bin-sha: 139fc9473ecc11dbcd0cb9c6098273c6233db6685602d90a13a03ba8673b58d3
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.11.30/gzip-1.15-freebsd-15.1-amd64.release.tar.xz
+bin-sha: fa4a2c071a1d9199e1032752c40fddafbc27add7bcdc70000667b6d1e20fb335

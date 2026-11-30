@@ -1,5 +1,5 @@
 summary: Burrows–Wheeler-based data compression utilities with high compression ratio
 webpage: https://sourceware.org/bzip2
 version: 1.0.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.11.27/bzip2-1.0.8-freebsd-15.1-amd64.release.tar.xz
-bin-sha: ee7f833b8cb60645210a979e3a6928a2311610b2f936aad0c9a0aa12534f0d49
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.11.30/bzip2-1.0.8-freebsd-15.1-amd64.release.tar.xz
+bin-sha: 94598c31827985196b880b013168cd522c785f408e99adf8a473e7999b7355a4

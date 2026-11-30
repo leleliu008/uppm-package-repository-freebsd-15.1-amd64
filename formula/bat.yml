@@ -1,5 +1,5 @@
 summary: Clone of cat(1) with syntax highlighting and Git integration
 webpage: https://github.com/sharkdp/bat
 version: 0.26.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.11.27/bat-0.26.1-freebsd-15.1-amd64.release.tar.xz
-bin-sha: e067af59f5f9e969bef0ddb9c9200934026bf709b96da85c0e1df03efceb065a
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.11.30/bat-0.26.1-freebsd-15.1-amd64.release.tar.xz
+bin-sha: 0843817de58200c49eae0c4d22bd8130cba30f57b1227df7b044cff800251a7e
