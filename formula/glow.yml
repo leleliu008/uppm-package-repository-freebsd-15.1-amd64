@@ -1,5 +1,5 @@
 summary: A terminal based markdown reader
 webpage: https://github.com/charmbracelet/glow
-version: 3.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.11.30/glow-3.0.0-freebsd-15.1-amd64.release.tar.xz
-bin-sha: 22b874699f44dded2a020be4a7099957717fca251e311ff390246dea8bd506fa
+version: 3.1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.12.07/glow-3.1.0-freebsd-15.1-amd64.release.tar.xz
+bin-sha: eec5cc9605c9c6e97dd76c0e50a9b15da50d1b114d62644c5ac6f5e3a55d04b1
