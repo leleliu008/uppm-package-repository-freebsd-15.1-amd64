@@ -1,5 +1,5 @@
 summary: A package of several programs related to finding differences between files
 webpage: https://www.gnu.org/software/diffutils
 version: 3.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.12.07/diffutils-3.12-freebsd-15.1-amd64.release.tar.xz
-bin-sha: a80069c57f17ed0e368bcbca1a61e17a62fbcfa6c1ef4ac164a2e94fbbe440cd
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.12.25/diffutils-3.12-freebsd-15.1-amd64.release.tar.xz
+bin-sha: abbd168af3bb64a97c57b55d8cfffa8e6b3db737264f559da384f9cf342429dc
