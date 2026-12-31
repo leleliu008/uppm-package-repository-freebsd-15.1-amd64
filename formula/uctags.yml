@@ -1,5 +1,5 @@
 summary: Maintained ctags implementation
 webpage: https://ctags.io/
-version: 2026.12.14
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.12.25/uctags-2026.12.14-freebsd-15.1-amd64.release.tar.xz
-bin-sha: 98910e98194c0949aa22568e54e3dc3693e9bc072ccd9f6ea8eed4dd9d0efa65
+version: 2026.12.31
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.12.31/uctags-2026.12.31-freebsd-15.1-amd64.release.tar.xz
+bin-sha: 6b192ffcffef7d8c9b9fc6be264bafca8ede6785f13ad91d9fb0d7ef2e54d3fe

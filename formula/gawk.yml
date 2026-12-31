@@ -1,5 +1,5 @@
 summary: GNU awk utility
 webpage: https://www.gnu.org/software/gawk
-version: 5.4.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.12.25/gawk-5.4.2-freebsd-15.1-amd64.release.tar.xz
-bin-sha: 4118bac69518cb1315e3bf9ef181d7c18d110693d66550853785b772c93d54c2
+version: 5.3.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.12.31/gawk-5.3.1-freebsd-15.1-amd64.release.tar.xz
+bin-sha: a01678fd630c2632353ecdc924f84131566fc5c865b097dfb7a9ef61d838df25

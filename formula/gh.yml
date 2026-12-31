@@ -1,5 +1,5 @@
 summary: A command-line interface that brings github.com functionality to your terminal
 webpage: https://github.com/cli/cli
-version: 2.107.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.12.25/gh-2.107.0-freebsd-15.1-amd64.release.tar.xz
-bin-sha: 7ae9cce6e4c8c2b1708ac3dcafebdeb38398d89b564f30adee6b910ff08f4e62
+version: 2.108.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-15.1-amd64/releases/download/2026.12.31/gh-2.108.0-freebsd-15.1-amd64.release.tar.xz
+bin-sha: 8efc2c90763ed79375bfe27034d30a1d62a811d44228fbf71a3c6f0367c8cef2
